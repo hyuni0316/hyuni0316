@@ -25,10 +25,10 @@
 </div>
 -->
 
-<h4>💚 I am... 💚</h4>
 <p> 
-  🏫 B.S. at Ewha Womans University - Computer Science<br>
-  🏫 M.S. Candidate at KAIST - Industrial Design <br>
+  Hi, I'm Hyun Lee, a Master's student at AI Experience Lab. My research explores human–AI interaction, with a focus on designing LLM‑based agents. I'm passionate about understanding how people perceive and interact with AI, and I strive to build user-centered AI systems.
+
+With a background in computer science, I love building web applications and using data analysis and visualization to bring ideas to life through code. I've also honed my creative problem‑solving skills and my UI/UX design skills through my industrial design studies.
 </p>
 
 
