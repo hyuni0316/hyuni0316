@@ -25,10 +25,16 @@
 </div>
 -->
 
-<p> 
-  Hi, I'm Hyun Lee, a Master's student at AI Experience Lab. My research explores human–AI interaction, with a focus on designing LLM‑based agents. I'm passionate about understanding how people perceive and interact with AI, and I strive to build user-centered AI systems.
+<p>
+  Hi, I'm Hyun Lee. I studied <b>human–AI interaction</b> at KAIST's <a href="https://ai-experience-lab.github.io/">AI Experience Lab</a>, with a focus on designing <b>agentic AI systems</b> and <b>tools for AI-generated content</b>. More broadly, I enjoy exploring how emerging technologies can create meaningful value for people and organizations.
+</p>
 
-With a background in computer science, I love building web applications and using data analysis and visualization to bring ideas to life through code. I've also honed my creative problem‑solving skills and my UI/UX design skills through my industrial design studies.
+<p>
+  With a background in computer science, I love building web applications and using data analysis to bring ideas to life through code. I've also honed creative problem‑solving skills and UI/UX design skills through industrial design studies.
+</p>
+
+<p>
+  🌐 <a href="https://hyun-lee.web.app/">Homepage</a> · <a href="https://www.linkedin.com/in/hyun-lee-08523a283/">LinkedIn</a>
 </p>
 
 
