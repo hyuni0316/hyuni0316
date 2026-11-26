@@ -1,54 +1,34 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,3,6,9,0&height=250&section=header&text=Hyun's%20Github&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=41)
+# Hi, I'm Hyun Lee 👋
 
-<!--
-<h3>🩷 SNS 🩷</h3>
-<a href="https://www.instagram.com/hyun__ini/" target=" Instagram"><img src="https://img.shields.io/badge/Instagram-FF00BF?style=flat-square&logo=instagram&logoColor=white"/width=110></a> 
-<a href="https://www.facebook.com/profile.php?id=100044179783207" target=" Facebook"><img src="https://img.shields.io/badge/Facebook-0080FF?style=flat-square&logo=facebook&logoColor=white"/width=101></a> 
-<a href="https://velog.io/@ccomi/series" target=" Velog"><img src="https://img.shields.io/badge/Velog-01DFA5?style=flat-square&logo=Velog&logoColor=white"/width=74></a> 
-<a href="https://www.youtube.com/channel/UCDFyLh6C-ZnTwW-_PeU-EcA" target=" youtube"><img src="https://img.shields.io/badge/Youtube-FF0000?style=flat-square&logo=youtube&logoColor=white"/width=98></a> 
+Agent Engineer intern at **Karrot** · M.S. in Industrial Design, **KAIST** · B.S. in Computer Science, **Ewha Womans University**
 
-<h3>💜 Tech Stack 💜</h3>
-<div style="display:inline;">
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white"> 
-<img src="https://img.shields.io/badge/JAVA-0489B1?style=for-the-badge&logo=Java&logoColor=white">
-<img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/MATLAB-FF8000?style=for-the-badge&logoColor=white"> 
-<img src="https://img.shields.io/badge/html-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript-&logoColor=white">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-<img src="https://img.shields.io/badge/REACT-61DAFB?style=for-the-badge&logo=react&logoColor=white">
-<img src="https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white">
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white">
-</div>
--->
+I studied **human–AI interaction** at KAIST's [AI Experience Lab](https://ai-experience-lab.github.io/), with a focus on designing **agentic AI systems** and **tools for AI-generated content**. More broadly, I enjoy exploring how emerging technologies can create meaningful value for people and organizations.
 
-<p>
-  Hi, I'm Hyun Lee. I studied <b>human–AI interaction</b> at KAIST's <a href="https://ai-experience-lab.github.io/">AI Experience Lab</a>, with a focus on designing <b>agentic AI systems</b> and <b>tools for AI-generated content</b>. More broadly, I enjoy exploring how emerging technologies can create meaningful value for people and organizations.
-</p>
+With a background in computer science, I love building web applications and using data analysis to bring ideas to life through code. Industrial design studies taught me creative problem-solving and UI/UX design.
 
-<p>
-  With a background in computer science, I love building web applications and using data analysis to bring ideas to life through code. I've also honed creative problem‑solving skills and UI/UX design skills through industrial design studies.
-</p>
+[Homepage](https://hyun-lee.web.app/) · [LinkedIn](https://www.linkedin.com/in/hyun-lee-08523a283/) · [Email](mailto:hyunini0408@gmail.com)
 
-<p>
-  🌐 <a href="https://hyun-lee.web.app/">Homepage</a> · <a href="https://www.linkedin.com/in/hyun-lee-08523a283/">LinkedIn</a>
-</p>
+## Recent
 
+- **2026.08** Started as an Agent Engineer intern on Karrot's AI Productivity & Agent team
+- **2026.08** Graduated with a Master's degree from KAIST Industrial Design
+- **2026.06** 🏆 STAT won a Red Dot Award 2026 in Service Design
+- **2026.03** Paper accepted to CHI EA '26
 
+## Selected work
 
+- [**Bunz**: A proactive personal work agent living in the Mac notch](https://hyun-lee.web.app/projects/bunz)<br><sub>Internship at Karrot, 2026</sub>
+- [**STAT**: Intelligent emergency response solution](https://hyun-lee.web.app/projects/stat)<br><sub>Red Dot Award 2026 Winner, Service Design</sub>
+- [**Lifegraphy**: Chatting with virtual customer personas](https://hyun-lee.web.app/projects/1)<br><sub>Project with LG Electronics, 2024–2025</sub>
+- [**AI-supported Short-form Video Pipeline**: Automating short-form video production with a conversational agent](https://hyun-lee.web.app/projects/human-ai-co-creation)<br><sub>Project with NH Investment, 2025</sub>
 
-<!--Here are some ideas to get you started:
-**hyuni0316/hyuni0316** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-- 🔭 I’m currently working on ...8
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[See all projects →](https://hyun-lee.web.app/projects)
 
+## Publications
+
+- [**SimShorts**: Designing an Agent-Based Simulation System of Audience Responses and Content Diffusion in Short-Form Video Platforms](https://hyun-lee.web.app/publications/6)<br><sub>Master's Thesis, KAIST, 2026</sub>
+- [**Understanding How Creators Collaborate with Conversational Agents in Short-Form Video Production**](https://dl.acm.org/doi/10.1145/3772363.3798927)<br><sub>CHI EA '26 · First author</sub>
+- [**FocusGen**: Visual Design Exploration through a Virtual Focus Group of Simulated Persona Agents](https://arxiv.org/abs/2608.28001)<br><sub>arXiv preprint, 2026</sub>
+- [**Prompirit**: Automatic Prompt Engineering Assistance for Improving AI-Generated Art Reflecting User Emotion](https://ieeexplore.ieee.org/document/10703854)<br><sub>IEEE IRI 2024 · Co-first author</sub>
+
+[See all publications →](https://hyun-lee.web.app/publications)
