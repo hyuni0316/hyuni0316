@@ -1,6 +1,6 @@
 # Hi, I'm Hyun Lee 👋
 
-Agent Engineer intern at **Karrot** · M.S. in Industrial Design, **KAIST** · B.S. in Computer Science, **Ewha Womans University**
+M.S. in Industrial Design, **KAIST** · B.S. in Computer Science, **Ewha Womans University** · Former Agent Engineer intern at **Karrot**
 
 I studied **human–AI interaction** at KAIST's [AI Experience Lab](https://ai-experience-lab.github.io/), with a focus on designing **agentic AI systems** and **tools for AI-generated content**. More broadly, I enjoy exploring how emerging technologies can create meaningful value for people and organizations.
 
@@ -10,7 +10,7 @@ With a background in computer science, I love building web applications and usin
 
 ## Recent
 
-- **2026.08** Started as an Agent Engineer intern on Karrot's AI Productivity & Agent team
+- **2026.11** Completed my Agent Engineer internship at Karrot (AI Productivity & Agent team)
 - **2026.08** Graduated with a Master's degree from KAIST Industrial Design
 - **2026.06** 🏆 STAT won a Red Dot Award 2026 in Service Design
 - **2026.03** Paper accepted to CHI EA '26
