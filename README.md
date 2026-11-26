@@ -1,7 +1,5 @@
 # Hi, I'm Hyun Lee 👋
 
-M.S. in Industrial Design, **KAIST** · B.S. in Computer Science, **Ewha Womans University** · Former Agent Engineer intern at **Karrot**
-
 I studied **human–AI interaction** at KAIST's [AI Experience Lab](https://ai-experience-lab.github.io/), with a focus on designing **agentic AI systems** and **tools for AI-generated content**. More broadly, I enjoy exploring how emerging technologies can create meaningful value for people and organizations.
 
 With a background in computer science, I love building web applications and using data analysis to bring ideas to life through code. Industrial design studies taught me creative problem-solving and UI/UX design.
